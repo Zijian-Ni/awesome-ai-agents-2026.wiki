@@ -1,9 +1,9 @@
 # 🤖 Awesome AI Agents 2026 — Wiki
 
-![Stars](https://img.shields.io/github/stars/Zijian-Ni/awesome-ai-agents-2026?style=flat-square) ![Forks](https://img.shields.io/github/forks/Zijian-Ni/awesome-ai-agents-2026?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/Zijian-Ni/awesome-ai-agents-2026?style=flat-square) ![Entries](https://img.shields.io/badge/entries-1666-blue?style=flat-square) ![Categories](https://img.shields.io/badge/categories-38-purple?style=flat-square) ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20%E4%B8%AD%E6%96%87%20%7C%20%E6%97%A5%E6%9C%AC%E8%AA%9E-informational?style=flat-square) ![License](https://img.shields.io/github/license/Zijian-Ni/awesome-ai-agents-2026?style=flat-square)
+![Stars](https://img.shields.io/github/stars/Zijian-Ni/awesome-ai-agents-2026?style=flat-square) ![Forks](https://img.shields.io/github/forks/Zijian-Ni/awesome-ai-agents-2026?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/Zijian-Ni/awesome-ai-agents-2026?style=flat-square) ![Entries](https://img.shields.io/badge/entries-1698-blue?style=flat-square) ![Categories](https://img.shields.io/badge/categories-38-purple?style=flat-square) ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20%E4%B8%AD%E6%96%87%20%7C%20%E6%97%A5%E6%9C%AC%E8%AA%9E-informational?style=flat-square) ![License](https://img.shields.io/github/license/Zijian-Ni/awesome-ai-agents-2026?style=flat-square)
 
 > **A curated, evidence-checked index of AI models, agent frameworks, protocols and products for 2026.**
-> 1,666 entries, including 1,633 in 38 catalogue categories and 33 in the Notable Projects list, maintained in **English**, **中文** and **日本語**. Curated for signal, not exhaustiveness.
+> 1,698 entries, including 1,665 in 38 catalogue categories and 33 in the Notable Projects list, maintained in **English**, **中文** and **日本語**. Curated for signal, not exhaustiveness.
 
 **[Browse the Agent Almanac](https://zijian-ni.github.io/awesome-ai-agents-2026/)** · [English](https://zijian-ni.github.io/awesome-ai-agents-2026/en/) · [简体中文](https://zijian-ni.github.io/awesome-ai-agents-2026/zh/) · [日本語](https://zijian-ni.github.io/awesome-ai-agents-2026/ja/)
 
@@ -38,6 +38,7 @@
 
 ## December 2026 updates
 
+- **December 19 morning refresh (1,666 → 1,698 entries).** Upgrades **Meta Muse Glimmer 1.5 (30B)** (Apache-2.0, 1M+ context, prerelease `muse-inference` `v0.1.0rc6`); adds **Anthropic Rattle** (unmaintained/unaudited Apache-2.0 research preview) & **Expanding our safeguards on AI research** (Dec 18, LLM pretraining blocks starting next Opus), **OpenAI** *Staying in the loop*, **Intelligent UI in ChatGPT**, **ChatGPT for Marketing**, **Skydive Windows** (+ holiday promo to 2027-01-02), & **Intel Mac support end** (2027-01-15), **MCP Swift SDK Tier 1** (`1.0.0`, SEP-2575) & **MCP Python SDK `v2.4.0`** (drops Python 3.10), **Claude** browser-task controls / Messages API MCP images / Self-hosted Agent Proxy Beta, **Irregular** offensive cyber eval (`$200M` Series B), **InfoQ** MCP Privacy Runbook, **GitLab Orbit GA**, **GitHub Apps OIDC Preview**, **Poki** (`app-0.5.5`, AGPL-3.0), **MiniMax OpenAgentCore** (`v0.25.0`, MIT), **`chonk.cpp`** (`v1.2.0`, ⚠️ Unverified), **Baidu ERNIE-5.5-Flash-Base**, **Tencent Hy4 flash**, **SenseNova Loop-9B**, **Ant Ling-3.2-air**, **Sage S2.1 Flash**, **Vidu S3**, **Kling Image 4.0**, **Bilibili IndexTTS 2.5**, **LynnReal-Hand**, **MLExpert**, **RoboCoEvo**, **Google GNM**, and **Cinetic**; updates **Alibaba Qwen4-Max** (`qwen4-max-preview` retired), **Meta Muse** Windows app, and stable pins (**OpenClaw `v2026.12.16`**, **LiteLLM `v1.114.2`**, **CrewAI `1.15.54`**, **Agno `v3.3.5`**, **Deep Agents CLI `0.2.27`**, **`hi harness` `v1.2.0`**); politely declined & closed PR **#173** (*Autotouch AI*).
 - **December 18 evening refresh (1,653 → 1,666 entries).** Adds **Google Gemini Helium (`gemini-helium`)** GA (`$1.50/$7.50` standard, `$0.075` implicit cache, 1M unified context, + Compare row), **OpenAI GPT-Live-1.2 (`gpt-live-1.2`) & Quip** (full-duplex WebRTC video + audio, 10 new API voices), **Noetra (`Noetra-110B` & `Noetra-226B-A20B`)** (Japan METI/NEDO FRONTia, application-gated non-commercial Japan-domestic orgs only), **Shanghai Innovation Institute Nex N3-266B-Base** (`Apache-2.0`, 266B/13B MoE, native 1M context), **Google EmbeddingGemma for Biomedicine** (~740M, HAI-DEF gated), **Hugging Face SmolSwarm-9B** (`Apache-2.0` 9.4B, `⚠️ Unverified`), **StepFun StepAudio 3 Series GA** (`stepaudio-3-realtime`/`-chat`/`-gen`/`-music`), **MiniMax Finance Last Exam (FLE) v1.0** (`MIT` 10 public Harbor tasks), **Robot Daily Exam (RDE)** (`MIT`, `⚠️ Unverified`), **T3 Code** (`MIT`, 104K+ stars), **Nuwax Agent OS** (`Apache-2.0` `v3.3.0`), **aoci-code** (`FSL-1.1-MIT`, 3.3K+ stars), and **AgentRun** (`Apache-2.0`, 1.4K+ stars). Confirms **GitHub Copilot's Dec 18 retirement** of **Kimi K3** & **MAI-Code-1.1-Flash** (plus Gemini Helium GA, Mobile policy GA, MCP Apps preview & PQC alerts preview), **Gemini TTS preview shutdown extended to 2027-01-30**, **Artificial Analysis Intelligence Index `v5.1`**, **Claude Auto Mode 2027-02-16 server-side safety cutover & Enterprise project tags GA**, **Google Workspace / Chat dedicated Agents rollout**, **Step 5 Preview Step Plan Dec 18 retirement** (pay-as-you-go API & weights unaffected) & **Step Router V1 Dec 22 retirement**, records the **Dec 16 Four-State AG federal AI lawsuit** & **Google.org Research Activation Fund** on the 2026 AI Timeline, and bumps 16 stable release pins (**Claude Code `v2.1.353`**, **Claude Agent SDK TS `v0.3.353` / PY `v0.2.200`**, **Copilot CLI `v1.0.129` / SDK `v2.0.16`**, **OpenHands `v1.57.0`**, **OpenCode `v2.6.4`**, **LangGraph `1.3.5` / `prebuilt==1.2.0`**, **CrewAI `1.15.53`**, **AG2 `v1.4.4`**, **Mastra `@mastra/core@1.91.0`**, **OpenAI Agents SDK `v0.28.0`**, **Microsoft Agent Framework `python-1.29.0`**, **LiveKit Agents `1.9.6`**, **Vercel `ai@7.1.15`**, **n8n `3.6.8`**, **Step Code CLI `v0.2.1`**, **MiniMax Code Desktop `v3.1.27`**, **GuaDa AI `v1.0.17`**). [Full December 18 changelog](https://zijian-ni.github.io/awesome-ai-agents-2026/en/changelog/)
 - **December 18 morning refresh (1,619 → 1,653 entries).** Adds **Xiaomi MiMo-V2.6 (Pro / Flash / Pro-UltraSpeed)** (`MIT` MoE) & **MiMoCode** (`MIT`, 13.8K+ stars), **Claude Sheets / Whiteboards / Motion / Data Certified Queries & Live Sharing GA**, **Inkling Interaction** (Thinking Machines Lab limited preview), **Perplexity for Engineering**, **Relic-Y2K-20B-Chat** (`Apache-2.0`), **Microsoft Agensh** (`MIT` `v1.5`), **MS-Agent** (`Apache-2.0` `v1.7.0`, 4.4K+ stars), **InternLM Sage-Evolve-35B** (`MIT`, 14.8K+ downloads), **Tencent LIVoice-Simul-4B** (`Apache-2.0`), **METR Monitorability Study**, **Japan AISI AI Safety Evaluation Perspectives Guide v1.20**, **Artificial Analysis Intelligence Index v5.0.2**, **ATLAS-Finance-AA**, **WorldAtlas** (`MIT`), **MARBLE** (NeurIPS 2026 E&D), **QueryPie AI Gateway**, **SuperNori**, **PiBot** (`⚠️ Unverified`), **Hob** (`MIT`), **Open Skydive** (`⚠️ Unverified`), **Dive Makeup** (`⚠️ Unverified`), **EvoInf** (`⚠️ Unverified`), **Fi-1-Preview** (`⚠️ Unverified`), **Lean4Human** (`⚠️ Unverified`), **Google Cloud Professional Agentic Architect Certification**, 4 primary agent research papers, and community PR **#172** incorporation **Kyboro** (`⚠️ Unverified`, credited to `@kyboro`). Applies security pins (**MCP Reference Servers `v2.9.0`** [`GHSA-rppc-7pwm-qf4p` / `GHSA-3vc8-qc33-7g2j`], **Google ADK `v2.17.1` & `v1.40.0`**, **LiteLLM `v1.114.1`**), fixes **GitHub Copilot's Dec 14 5-model retirement / Kimi K3 Dec 18 scheduled deprecation** and **OpenAI's Dec 15 self-serve fine-tuning shutdown past tense**, updates Gemini TTS/Live statuses and **2026 AI Timeline** (*Newsweek LLC v. OpenAI*), and bumps stable pins (**Codex CLI `rust-v0.179.0`**, **OpenHands `v1.55.0`**, **OpenClaw `v2026.12.15`**, **Mastra `@mastra/core@1.90.0`**, **Ollama `v0.40.24`**, **MCP TS SDK `v2.6.0`**, **ACP `schema-v1.39.0`**, **Hermes Agent `v1.0.7`**, **n8n `3.6.7`**, **AG2 `v1.4.3`**, **Vercel `ai@7.1.14`**, **Playwright MCP `v0.0.88`**, **TaroBird `v1.11.5`**, **OpenBot `v1.2.25` / 16K+ stars**, **Step Code Desktop `v1.0.6`**). [Full December 18 changelog](https://zijian-ni.github.io/awesome-ai-agents-2026/en/changelog/)
 - **December 17 evening refresh (1,594 → 1,619 entries).** Crosses 1,600 entries with **Mistral 5 Flash** (`422.1B/24.1B`, `$0.21/$0.025/$0.60`) & **Mistral 5 Nano** (`95.2B/6.7B`, `$0.105/$0.0125/$0.30`, Public Preview open weights, non-OSI Mistral Ecosystem Open-Weight 5 License), **Mistral Studio Workflows GA**, **Meta Muse Realtime Voice GA** (`muse-realtime-voice-1.0`, `$0.02/min` + delegated tokens, + Compare Voice row), **Claude Conjectures** (biology catalog + up to $100M rolling grants), **Anthropic Claude Voice Mode task execution GA / Quick Write beta / Live Translate beta**, **Claude Smart Reports MCP beta**, **Anthropic EFS + ZDR for Platforms public beta**, **Google Workspace AI Tools Addendum (Google MCP mandate)**, **Replit Cloud Agents Security Scanning with OpenAI Daybreak Trusted Access** (early access), **Perplexity Hydra 1 Flash & Hydra Harness** (`MIT` 321B MoE RL), **LiveBench 2.0** (`Apache-2.0`), **Google Gemini App for Mac free Computer Use**, **ServiceNow Apriel Agent Preview** (`MIT`), **NTT Docomo Business × ExaWizards Closed AI Agent**, **GenericAgent** (`MIT`, 14.5K+ stars), **AnyDive** (`Apache-2.0` preview, `⚠️ Unverified`), **Relax** (`Apache-2.0`), **AI-IAM** (`MIT`, `⚠️ Unverified`), **ETH Zurich / METR *AI Agents Enable Mass Profiling***, **Gemini Skills** (`Apache-2.0`), **DeftHand** (`GPL-3.0` beta, `⚠️ Unverified`), **PaperDraw** (`Apache-2.0`, `⚠️ Unverified`), **Datawhale How-Agentic** (`CC BY-NC-SA 4.0`), and **ModelScope Agent Hub** — plus **Replit acquiring Cline** (stays Apache-2.0; hosted credits/ClinePass end 2027-01-15), **Databricks Unity Ontology & Ontology Manager GA**, **GitHub Copilot GA in Apple Xcode 27.3 & cloud dotfiles**, **Kimi K3** scheduled Dec 18 hosted retirement (HF weights stay), **MiniMax MIM** gated beta, **Grok Build Windows cloud-agent VMs**, neutral **U.S. TRACE Act (H.R. 11301)** timeline note (introduced, not enacted), and stable pins (`Claude Code v2.1.352`, `Claude Agent SDK TS v0.3.352` / `PY v0.2.199`, `OpenCode v2.6.3`, `Qwen Code v0.30.6`, `Gemini CLI v0.74.1`, `Vercel ai@7.1.13`, `goose v1.64.0`, `LiveKit Agents 1.9.5`, `Ollama v0.40.23`, `Pydantic AI v2.82.0`, `Grok Bot 1.12.1`, `n8n@3.6.6`, `Nova Personal Agent v1.2.0`). [Full December 17 changelog](https://zijian-ni.github.io/awesome-ai-agents-2026/en/changelog/)
@@ -68,48 +69,48 @@
 
 | Category | Entries |
 | --- | ---: |
-| [Foundation Models 2026](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/foundation-models/) | 335 |
-| [Multimodal & Generative AI](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/multimodal-generative-ai/) | 102 |
-| [Agent Protocols & Standards](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-protocols-standards/) | 46 |
+| [Foundation Models 2026](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/foundation-models/) | 339 |
+| [Multimodal & Generative AI](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/multimodal-generative-ai/) | 106 |
+| [Agent Protocols & Standards](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-protocols-standards/) | 47 |
 | [Agent Frameworks](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-frameworks/) | 72 |
 | [Agent IDEs & Visual Builders](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-ides-visual-builders/) | 15 |
 | [Agent Memory](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-memory/) | 28 |
 | [Tool & API Integration](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/tool-api-integration/) | 36 |
 | [Agent Economy & Marketplaces](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-economy-marketplaces/) | 13 |
 | [Agent Sandboxing & Compute Isolation](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-sandboxing-compute-isolation/) | 16 |
-| [Agent Security](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-security/) | 85 |
+| [Agent Security](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-security/) | 88 |
 | [RAG & Knowledge](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/rag-knowledge/) | 23 |
-| [Local LLM Runtimes & Inference Serving](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/local-llm-runtimes-inference-serving/) | 31 |
+| [Local LLM Runtimes & Inference Serving](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/local-llm-runtimes-inference-serving/) | 32 |
 | [LLM Gateways, Routing & Cost Control](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/llm-gateways-routing-cost-control/) | 18 |
-| [Fine-tuning, Post-training & Agent RL](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/fine-tuning-post-training-agent-rl/) | 25 |
+| [Fine-tuning, Post-training & Agent RL](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/fine-tuning-post-training-agent-rl/) | 26 |
 | [Prompt Programming & Structured Output](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/prompt-programming-structured-output/) | 22 |
 | [Document AI, OCR & Parsing](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/document-ai-ocr-parsing/) | 14 |
 | [Web Search, Crawling & Data APIs for Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/web-search-crawling-data-apis-for-agents/) | 16 |
 | [Coding Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/coding-agents/) | 85 |
 | [Physical AI & Embodied Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/physical-ai-embodied-agents/) | 71 |
-| [Agent Simulation & World Models](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-simulation-world-models/) | 24 |
+| [Agent Simulation & World Models](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-simulation-world-models/) | 25 |
 | [Benchmarks & Leaderboards](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/benchmarks-leaderboards/) | 58 |
 | [Computer Use & Desktop Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/computer-use-desktop-agents/) | 28 |
-| [Browser & Web Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/browser-web-agents/) | 26 |
-| [Voice & Multimodal Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/voice-multimodal-agents/) | 36 |
+| [Browser & Web Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/browser-web-agents/) | 27 |
+| [Voice & Multimodal Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/voice-multimodal-agents/) | 37 |
 | [Personal AI Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/personal-ai-agents/) | 44 |
-| [Mobile Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/mobile-agents/) | 14 |
-| [Enterprise Agent Platforms](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/enterprise-agent-platforms/) | 53 |
-| [Agent Hosting & Deployment Runtimes](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-hosting-deployment-runtimes/) | 20 |
+| [Mobile Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/mobile-agents/) | 15 |
+| [Enterprise Agent Platforms](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/enterprise-agent-platforms/) | 54 |
+| [Agent Hosting & Deployment Runtimes](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-hosting-deployment-runtimes/) | 21 |
 | [Workflow Automation & Agentic Pipelines](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/workflow-automation-agentic-pipelines/) | 19 |
 | [Data, Analytics & Text-to-SQL Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/data-analytics-text-to-sql-agents/) | 19 |
-| [Customer Service, Sales & Marketing Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/customer-service-sales-marketing-agents/) | 17 |
-| [DevOps, SRE & SecOps Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/devops-sre-secops-agents/) | 18 |
-| [Science, Health & Life-Science Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/science-health-life-science-agents/) | 21 |
+| [Customer Service, Sales & Marketing Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/customer-service-sales-marketing-agents/) | 18 |
+| [DevOps, SRE & SecOps Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/devops-sre-secops-agents/) | 19 |
+| [Science, Health & Life-Science Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/science-health-life-science-agents/) | 22 |
 | [Finance, Legal & Professional-Services Agents](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/finance-legal-professional-services-agents/) | 21 |
 | [Agent Evaluation & Observability](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/agent-evaluation-observability/) | 37 |
-| [AI Research Tools](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/ai-research-tools/) | 30 |
+| [AI Research Tools](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/ai-research-tools/) | 34 |
 | [Learning Resources](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/learning-resources/) | 41 |
-| [Chinese AI Ecosystem](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/chinese-ai-ecosystem/) | 54 |
+| [Chinese AI Ecosystem](https://zijian-ni.github.io/awesome-ai-agents-2026/en/c/chinese-ai-ecosystem/) | 59 |
 | [Notable projects](https://zijian-ni.github.io/awesome-ai-agents-2026/en/timeline/#notable) | 33 |
-| **Total** | **1,666** |
+| **Total** | **1,698** |
 
-Counts on December 18, 2026 include each catalogue appearance. Comparison tables and scenario prompts are counted separately. [Compare models and tools](https://zijian-ni.github.io/awesome-ai-agents-2026/en/compare/) · [Scenario guide](https://zijian-ni.github.io/awesome-ai-agents-2026/en/decide/) · [Timeline](https://zijian-ni.github.io/awesome-ai-agents-2026/en/timeline/)
+Counts on December 19, 2026 include each catalogue appearance. Comparison tables and scenario prompts are counted separately. [Compare models and tools](https://zijian-ni.github.io/awesome-ai-agents-2026/en/compare/) · [Scenario guide](https://zijian-ni.github.io/awesome-ai-agents-2026/en/decide/) · [Timeline](https://zijian-ni.github.io/awesome-ai-agents-2026/en/timeline/)
 
 
 ---
@@ -154,7 +155,7 @@ Removals follow the same evidence standard: a project is dropped when its reposi
 | Item | Detail |
 | --- | --- |
 | Review cadence | Full sweep at least monthly; targeted corrections in between |
-| Latest category review | **2026-12-18** across all 38 categories |
+| Latest category review | **2026-12-19** across all 38 categories |
 | What a sweep covers | All 38 catalogue categories, comparison rows, scenario prompts, stack recipes, anti-picks and the timeline |
 | Evidence kept | Source URL, access date and a short supporting excerpt for each changed fact |
 | Version pins | Re-verified against release pages; prereleases are labelled as such |
@@ -201,4 +202,4 @@ Self-promotional blasts across many awesome lists are declined. Entries must des
 
 Maintained by **[Zijian Ni](https://github.com/Zijian-Ni)**. Third-party contributions are credited in the changelog rather than absorbed silently. Released under the [MIT License](https://github.com/Zijian-Ni/awesome-ai-agents-2026/blob/main/LICENSE).
 
-*Wiki last updated December 18, 2026. For the catalogue itself, start with the [English README](https://github.com/Zijian-Ni/awesome-ai-agents-2026/blob/main/README.md), [中文版](https://github.com/Zijian-Ni/awesome-ai-agents-2026/blob/main/README.zh-CN.md) or [日本語版](https://github.com/Zijian-Ni/awesome-ai-agents-2026/blob/main/README.ja.md).*
+*Wiki last updated December 19, 2026. For the catalogue itself, start with the [English README](https://github.com/Zijian-Ni/awesome-ai-agents-2026/blob/main/README.md), [中文版](https://github.com/Zijian-Ni/awesome-ai-agents-2026/blob/main/README.zh-CN.md) or [日本語版](https://github.com/Zijian-Ni/awesome-ai-agents-2026/blob/main/README.ja.md).*
